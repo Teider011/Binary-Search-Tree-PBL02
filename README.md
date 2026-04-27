@@ -1,27 +1,53 @@
-# Binary-Search-Tree-PBL02
+# Binary Search Tree — PBL02
 
-Descrição
-Este projeto contém a implementação de dois sistemas utilizando estruturas de dados dinâmicas desenvolvidas em Java: um algoritmo de preenchimento de imagem (Flood Fill) e uma árvore de gerenciamento de rankings.
+Projeto da disciplina de estruturas de dados (PUCPR), implementando um sistema de ranking de jogadores usando uma Árvore Binária de Busca (BST) com visualização gráfica em Java Swing.
 
-Funcionalidades
-Flood Fill: Algoritmo para preencher áreas de uma imagem (labirinto.png) utilizando as estruturas de Pilha (DFS) ou Fila (BFS).
+## Funcionalidades
 
-Árvore Binária de Busca: Sistema para organizar e visualizar o ranking de jogadores, com suporte a inserção, remoção e busca.
+- **Inserir jogador** — adiciona um jogador com nickname e ranking à árvore
+- **Buscar jogador** — localiza um jogador pelo nickname
+- **Remover jogador** — remove um jogador da árvore com rebalanceamento correto
+- **Exibir em ordem** — percurso inOrder impresso no console (ranking crescente)
+- **Visualização gráfica** — janela Swing que desenha a árvore em tempo real, atualizando após cada inserção ou remoção
 
-Visualização Gráfica: Interfaces em Swing para acompanhar o preenchimento dos pixels e a estrutura da árvore de busca.
+## Estrutura do Projeto
 
-Estruturas de Dados Customizadas
-Pilha (Stack): Implementação baseada em nós para busca em profundidade.
+```
+src/br/pucpr/PJBL2/
+├── Main.java              # Ponto de entrada, menu via JOptionPane
+├── BinarySearchTree.java  # Lógica da BST (insert, search, remove, inOrder)
+├── Node.java              # Nó da árvore (player, left, right)
+├── Player.java            # Entidade jogador (nickname, ranking)
+└── GraficoDaArvore.java   # Painel Swing que desenha a árvore graficamente
+```
 
-Fila (Queue): Implementação baseada em nós para busca em largura.
+## Como executar
 
-Árvore Binária (BST): Estrutura hierárquica para armazenamento de objetos do tipo Player.
+### Pré-requisitos
 
-Nós Dinâmicos: Classes Node e TreeNode para suporte às estruturas acima
+- Java 17 ou superior
+- IntelliJ IDEA (recomendado)
 
+### Passos
 
-Membros: 
+1. Clone o repositório
+2. Abra o projeto no IntelliJ IDEA
+3. Execute a classe `Main`
 
-Adrian
-Lucas
-Vinicius 
+O programa carrega automaticamente o arquivo `jogadores.csv` se ele estiver na raiz do projeto. Caso contrário, um conjunto padrão de jogadores é inserido.
+
+## Formato do CSV
+
+O arquivo `jogadores.csv` deve seguir o formato:
+
+```
+nickname,ranking
+jogador,100
+botA,50
+botB,150
+```
+
+## Membros
+
+- Lucas Azzolin Haubmann
+- Vinicius de lima Teider
