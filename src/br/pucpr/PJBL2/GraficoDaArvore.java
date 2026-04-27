@@ -1,14 +1,14 @@
-package br.pucpr.floodfill;
+package br.pucpr.PJBL2;
 
 import javax.swing.*;
 import java.awt.*;
 
-public class ArvoreVisualizador extends JPanel {
+public class GraficoDaArvore extends JPanel {
     private BinarySearchTree arvore;
     private final int RAIO = 20;
     private final int ESPACAMENTO_V = 50;
 
-    public ArvoreVisualizador(BinarySearchTree arvore) {
+    public GraficoDaArvore(BinarySearchTree arvore) {
         this.arvore = arvore;
         setBackground(Color.WHITE);
     }
@@ -21,7 +21,7 @@ public class ArvoreVisualizador extends JPanel {
         }
     }
 
-    private void desenharNo(Graphics g, TreeNode no, int x, int y, int offsetH) {
+    private void desenharNo(Graphics g, Node no, int x, int y, int offsetH) {
         g.setColor(Color.BLACK);
         if (no.getLeft() != null) {
             g.drawLine(x, y, x - offsetH, y + ESPACAMENTO_V);
@@ -41,7 +41,6 @@ public class ArvoreVisualizador extends JPanel {
         String texto = no.getPlayer().getNickname();
         int larguraTexto = g.getFontMetrics().stringWidth(texto);
         g.drawString(texto, x - (larguraTexto / 2), y + 5);
-
     }
 
     public void exibir() {

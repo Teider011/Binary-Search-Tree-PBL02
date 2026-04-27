@@ -1,4 +1,4 @@
-package br.pucpr.floodfill;
+package br.pucpr.PJBL2;
 
 public class Player {
     private String nickname;
